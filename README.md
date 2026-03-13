@@ -1,0 +1,2 @@
+# SW2000R-TSN-Switch-with-RJ45-or-M12X
+SW2000 Series RJ45 TSN Switch, SW2000R TSN, 8 channels 100/1000BAST-T RJ45, 3 channels 2.5/5/10G SFP+, 802.1AS, IEEE1588, BC bridge.
